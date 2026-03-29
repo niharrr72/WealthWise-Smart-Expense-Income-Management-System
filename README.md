@@ -1,3 +1,7 @@
+## Live Demo
+
+Try out the live application here: [WealthWise Live App](https://wealth-wise-smart-expense-income-ma.vercel.app)
+
 # 💸 WealthWise - Smart Expense & Income Tracker
 
 **WealthWise** is a modern, full-stack expense and income tracker built with React and Node.js. Track your spending, manage earnings, and monitor your monthly balance with a beautiful glassmorphism UI.
@@ -43,3 +47,5 @@ cd Frontend/frontend && npm install && npm run dev
 - 💼 LinkedIn: [Nihar Routray](https://www.linkedin.com/in/nihar-routray-6b9b72337)
 
 ---
+
+
