@@ -1,33 +1,45 @@
-# 💸 SpendWise - Smart Expense Tracker
+# 💸 WealthWise - Smart Expense & Income Tracker
 
-**SpendWise** is a simple yet powerful web-based expense tracker built using PHP and MySQL. It allows users to manage budgets, track daily expenses, and analyze spending habits with AI-powered suggestions.
+**WealthWise** is a modern, full-stack expense and income tracker built with React and Node.js. Track your spending, manage earnings, and monitor your monthly balance with a beautiful glassmorphism UI.
 
 ---
 
 ## 🚀 Features
 
-- 🔐 **User Authentication** – Secure registration and login system.
-- 📊 **Dashboard** – Overview of budgets, expenses, and savings.
-- 💰 **Add Budget** – Set and track monthly or custom budgets.
-- 🧾 **Record Expense** – Log and categorize expenses.
-- 💼 **Manage Transactions** – Edit, delete, or review expense history.
-- 📤 **Export Transactions** – Download transaction data in CSV format.
-- 👤 **User Profile Management** – Manage personal account settings.
-- 🤖 **AI Assistance** – Smart tips to optimize spending habits.
+-  **Dashboard** – Overview of total spent, monthly balance, and transaction count.
+- 💰 **Add Earnings** – Record income with amount, description, and date.
+- 🧾 **Record Expenses** – Log expenses with category, description, and date.
+- 💼 **Manage Transactions** – Edit, delete, or review expense and earning history.
+- 📤 **Export CSV** – Download transaction data with a confirmation popup.
+- 👤 **User Profile** – Set display name and currency preference (USD, EUR, GBP, INR).
+- 🤖 **AI Tips** – Smart insights based on your monthly spending habits.
+- 🌙 **Modern UI** – Dark theme with glassmorphism design.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: HTML, CSS, JavaScript  
-- **Backend**: PHP  
-- **Database**: MySQL
+- **Frontend**: React, Vite, Axios  
+- **Backend**: Node.js, Express.js  
+- **Database**: MongoDB
 
 ---
+
+## ▶️ Running Locally
+
+```bash
+# Terminal 1 - Backend
+cd Backend && npm install && npm start
+
+# Terminal 2 - Frontend
+cd Frontend/frontend && npm install && npm run dev
+```
+
+---
+
 ## 🔗 Connect with Me
 
-- 🔗 GitHub: [@ADiTyaRaj8969](https://github.com/ADiTyaRaj8969)  
-- ✉️ Email: adivid198986@gmail.com  
-- 💼 LinkedIn: [Aditya Raj](https://www.linkedin.com/in/aditya-raj-710a5a291/)
+- ✉️ Email: niharroutray72@gmail.com | nr8280@srmist.edu.in  
+- 💼 LinkedIn: [Nihar Routray](https://www.linkedin.com/in/nihar-routray-6b9b72337)
 
 ---

@@ -1,16 +1,13 @@
 import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
+import "./index.css";
 
 function App() {
-  const [token, setToken] = useState("");
-
   return (
-    <BrowserRouter>
+    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <Routes>
-        <Route path="/" element={<Login setToken={setToken} />} />
-        <Route path="/dashboard" element={<Dashboard token={token} />} />
+        <Route path="/*" element={<Dashboard />} />
       </Routes>
     </BrowserRouter>
   );
